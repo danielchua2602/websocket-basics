@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebSocket Chat</title>
+    <script src="https://cdn.socket.io/4.8.3/socket.io.min.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <h1>WebSocket Chat Room</h1>
+
+    <ul id="messages"></ul>
+
+    <form id="form">
+      <input id="input" autocomplete="off" placeholder="Type a message..." />
+      <button type="submit">Send</button>
+    </form>
+
+    <h2>Sum</h2>
+    <p>Total Sum: <span id="totalSum">0</span></p>
+    <input id="sumInput" type="number" placeholder="Enter a number to sum" />
+    <button id="sumButton">Add</button>
+  </body>
+</html>

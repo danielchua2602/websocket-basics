@@ -1,0 +1,9 @@
+# Dependencies - reinstalled from package.json / package-lock.json via `npm install`
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor cruft
+.DS_Store
